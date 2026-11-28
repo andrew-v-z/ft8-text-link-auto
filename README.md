@@ -6,7 +6,7 @@ This software transforms a standard HF/VHF transceiver into an automated text me
 
 ## 📑 Architectural Manifesto & Technical Priority (FT8-TAP)
 
-In 2025, the concept of multi-channel FT8 multiplexing for tactical MANET (Mobile Ad-hoc Networks) was conceptualized and developed by the author. This architecture allows the transmission of up to 384 characters instead of the standard 13 characters within a compressed time frame by concurrently processing multiple subcarriers. 
+In 2025, the concept of multi-channel FT8 multiplexing for tactical Mesh/MANET (Mobile Ad-hoc Networks) was conceptualized and developed by the author. This architecture allows the transmission of up to 384 characters instead of the standard 13 characters within a compressed time frame by concurrently processing multiple subcarriers. 
 
 Alongside this breakthrough, a specialized tactical radio cluster protocol was engineered, establishing fully automated, autonomous communication infrastructure for up to 46 radio stations. This protocol is officially designated as FT8-TAP (Tactical Advanced Protocol).
 
@@ -47,6 +47,9 @@ Andrew Zaharov (andrew-v-z), "Advanced Multi-Channel Tactical HF Modem (ft8-text
 • Real-Time Link Quality Analysis (LQA): The software automatically monitors ionospheric radio propagation and SNR levels between the Master station and all 45 Subordinate nodes, rendering an intuitive, glanceable connectivity map in real time.
 
 • Fully Concurrent Operations: Network health monitoring, automatic synchronization of drifting nodes, and active text traffic routing occur simultaneously and seamlessly within the protocol stack.
+
+• Roadmap — Self-Organizing Mesh Architecture: Expands the Master-Subordinate cluster into a decentralized, self-organizing Mesh network via distributed over-the-air channel probing from every node, building a real-time local SNR/LQA matrix for autonomous multi-hop relaying and dynamic route recalculation.
+
 
 
 ## ⚙️ Technical Implementation
